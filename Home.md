@@ -1,2 +1,2 @@
 # Destin Vauban
-[Principes](Principes)
+[Principes](Principes de Destin)
