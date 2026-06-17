@@ -1,1 +1,3 @@
-Principal : [Liste des exploits/réussites](Exploits)
+Principal : [Liste des exploits/réussites](Exploits-techniques)
+
+Faveur du roi
