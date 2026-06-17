@@ -1,1 +1,1 @@
-Principal : [Exploits](Liste des exploits/réussites)
+Principal : [Liste des exploits/réussites](Exploits)
