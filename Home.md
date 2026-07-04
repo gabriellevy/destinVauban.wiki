@@ -5,6 +5,7 @@ cf class SituationVauban
 * Date départ : 1er mai 1644 ?? (à 11 ans)
 
 * chapitre 2 études : 1646
+chapitre 3 : débuts militaires : 17 mars 1651
 
 [Principes de Destin](Principes)
 
