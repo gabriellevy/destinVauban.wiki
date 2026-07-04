@@ -10,3 +10,5 @@ chapitre 3 : débuts militaires : 17 mars 1651
 [Principes de Destin](Principes)
 
 [Fils rouges](Fils-rouges)
+
+[Personnages](Personnages)
