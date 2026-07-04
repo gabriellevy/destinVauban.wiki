@@ -16,3 +16,7 @@ chapitre 3 : débuts militaires : 17 mars 1651
 [Choix vices vertus](Choix-vices-vertus)
 
 [Scène allongée à suspense](Scène-allongée-à-suspense)
+
+# A faire : 
+* représenter ses voyages/ réalisations sur une carte de France
+* scanner les images du livre, surtout les forteresses
