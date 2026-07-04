@@ -20,3 +20,4 @@ chapitre 3 : débuts militaires : 17 mars 1651
 # A faire : 
 * représenter ses voyages/ réalisations sur une carte de France
 * scanner les images du livre, surtout les forteresses
+* ?? faire un truc à base de sa défense des protestants ??
